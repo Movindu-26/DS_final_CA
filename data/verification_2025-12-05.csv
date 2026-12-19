@@ -1,0 +1,61 @@
+item,market,pricetype,official,date,unit,price_lkr
+Beans,Pettah,Wholesale,800.0,2025-12-05,Rs./kg,800.0
+Beans,Dambulla,Wholesale,675.0,2025-12-05,Rs./kg,675.0
+Beans,Pettah,Retail,900.0,2025-12-05,Rs./kg,900.0
+Beans,Dambulla,Retail,705.0,2025-12-05,Rs./kg,705.0
+Beans,Narahenpita,Retail,1000.0,2025-12-05,Rs./kg,1000.0
+Carrot,Pettah,Wholesale,250.0,2025-12-05,Rs./kg,250.0
+Carrot,Dambulla,Wholesale,215.0,2025-12-05,Rs./kg,215.0
+Carrot,Pettah,Retail,300.0,2025-12-05,Rs./kg,300.0
+Carrot,Dambulla,Retail,245.0,2025-12-05,Rs./kg,245.0
+Carrot,Narahenpita,Retail,480.0,2025-12-05,Rs./kg,480.0
+Cabbage,Pettah,Wholesale,200.0,2025-12-05,Rs./kg,200.0
+Cabbage,Dambulla,Wholesale,160.0,2025-12-05,Rs./kg,160.0
+Cabbage,Pettah,Retail,250.0,2025-12-05,Rs./kg,250.0
+Cabbage,Dambulla,Retail,190.0,2025-12-05,Rs./kg,190.0
+Cabbage,Narahenpita,Retail,400.0,2025-12-05,Rs./kg,400.0
+Tomato,Pettah,Wholesale,200.0,2025-12-05,Rs./kg,200.0
+Tomato,Dambulla,Wholesale,190.0,2025-12-05,Rs./kg,190.0
+Tomato,Pettah,Retail,250.0,2025-12-05,Rs./kg,250.0
+Tomato,Dambulla,Retail,220.0,2025-12-05,Rs./kg,220.0
+Tomato,Narahenpita,Retail,360.0,2025-12-05,Rs./kg,360.0
+Brinjal,Pettah,Wholesale,300.0,2025-12-05,Rs./kg,300.0
+Brinjal,Dambulla,Wholesale,275.0,2025-12-05,Rs./kg,275.0
+Brinjal,Pettah,Retail,350.0,2025-12-05,Rs./kg,350.0
+Brinjal,Dambulla,Retail,305.0,2025-12-05,Rs./kg,305.0
+Brinjal,Narahenpita,Retail,600.0,2025-12-05,Rs./kg,600.0
+Pumpkin,Pettah,Wholesale,120.0,2025-12-05,Rs./kg,120.0
+Pumpkin,Dambulla,Wholesale,100.0,2025-12-05,Rs./kg,100.0
+Pumpkin,Pettah,Retail,170.0,2025-12-05,Rs./kg,170.0
+Pumpkin,Dambulla,Retail,130.0,2025-12-05,Rs./kg,130.0
+Pumpkin,Narahenpita,Retail,200.0,2025-12-05,Rs./kg,200.0
+Snake gourd,Pettah,Wholesale,500.0,2025-12-05,Rs./kg,500.0
+Snake gourd,Dambulla,Wholesale,335.0,2025-12-05,Rs./kg,335.0
+Snake gourd,Pettah,Retail,550.0,2025-12-05,Rs./kg,550.0
+Snake gourd,Dambulla,Retail,365.0,2025-12-05,Rs./kg,365.0
+Snake gourd,Narahenpita,Retail,600.0,2025-12-05,Rs./kg,600.0
+Green Chilli,Pettah,Wholesale,500.0,2025-12-05,Rs./kg,500.0
+Green Chilli,Dambulla,Wholesale,475.0,2025-12-05,Rs./kg,475.0
+Green Chilli,Pettah,Retail,600.0,2025-12-05,Rs./kg,600.0
+Green Chilli,Dambulla,Retail,505.0,2025-12-05,Rs./kg,505.0
+Green Chilli,Narahenpita,Retail,700.0,2025-12-05,Rs./kg,700.0
+Lime,Pettah,Wholesale,400.0,2025-12-05,Rs./kg,400.0
+Lime,Dambulla,Wholesale,290.0,2025-12-05,Rs./kg,290.0
+Lime,Pettah,Retail,500.0,2025-12-05,Rs./kg,500.0
+Lime,Dambulla,Retail,320.0,2025-12-05,Rs./kg,320.0
+Lime,Narahenpita,Retail,800.0,2025-12-05,Rs./kg,800.0
+Coconut (Avg.),Pettah,Wholesale,170.0,2025-12-05,Rs./Nut,170.0
+Coconut (Avg.),Dambulla,Wholesale,155.0,2025-12-05,Rs./Nut,155.0
+Coconut (Avg.),Pettah,Retail,200.0,2025-12-05,Rs./Nut,200.0
+Coconut (Avg.),Dambulla,Retail,160.0,2025-12-05,Rs./Nut,160.0
+Coconut (Avg.),Narahenpita,Retail,220.0,2025-12-05,Rs./Nut,220.0
+Banana (Sour),Pettah,Wholesale,100.0,2025-12-05,Rs./kg,100.0
+Banana (Sour),Dambulla,Wholesale,75.0,2025-12-05,Rs./kg,75.0
+Banana (Sour),Pettah,Retail,150.0,2025-12-05,Rs./kg,150.0
+Banana (Sour),Dambulla,Retail,105.0,2025-12-05,Rs./kg,105.0
+Banana (Sour),Narahenpita,Retail,220.0,2025-12-05,Rs./kg,220.0
+Papaw,Pettah,Wholesale,240.0,2025-12-05,Rs./kg,240.0
+Papaw,Dambulla,Wholesale,125.0,2025-12-05,Rs./kg,125.0
+Papaw,Pettah,Retail,280.0,2025-12-05,Rs./kg,280.0
+Papaw,Dambulla,Retail,155.0,2025-12-05,Rs./kg,155.0
+Papaw,Narahenpita,Retail,220.0,2025-12-05,Rs./kg,220.0
